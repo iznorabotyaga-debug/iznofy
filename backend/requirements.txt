@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+httpx
+yt-dlp
+ytmusicapi
+pillow
+python-multipart
