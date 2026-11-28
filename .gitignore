@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+static/
+dist/
+build/
+data/
+*.db
+*.exe
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+*.keystore
+.env
